@@ -32,7 +32,6 @@ default_layout "compact-top"
 
 nested_session_handling "descend"
 simplified_ui true
-theme "ansi"
 
 // Ghostty already shows notifications; don't duplicate them as desktop pop-ups
 attention {
