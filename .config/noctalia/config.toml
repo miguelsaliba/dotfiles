@@ -72,6 +72,9 @@ temperature_night = 2500
 [notification]
 monitors = [ "DP-2" ]
 
+[plugins]
+enabled = [ "noctalia/translator" ]
+
 [shell]
 font_family = "Montserrat"
 telemetry_enabled = true
@@ -87,7 +90,7 @@ wallpaper_scheme = "m3-content"
 
     [theme.templates]
     builtin_ids = [ "gtk3", "gtk4", "qt" ]
-    community_ids = [ "pywalfox" ]
+    community_ids = [ "pywalfox", "zapfast", "vicinae" ]
 
         [theme.templates.user.niri-colors]
         input_path = "/usr/share/noctalia/assets/templates/niri/niri.kdl"
@@ -113,7 +116,7 @@ show_label = false
 [widget.tray]
 colorize_icons = true
 drawer = true
-pinned = [ "Signal Desktop" ]
+pinned = [ "Signal Desktop", "zapfast" ]
 
 [widget.weather]
 show_condition = false
