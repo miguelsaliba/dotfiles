@@ -1,7 +1,6 @@
 plugins {
     compact-bar location="zellij:bars" {
         role "compact-bar"
-        tooltip ""
     }
 }
 
