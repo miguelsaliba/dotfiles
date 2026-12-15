@@ -33,6 +33,8 @@ input {
 
 output "DP-1" {
     variable-refresh-rate on-demand=true
+    position x=0 y=0
+    scale 1.25
 }
 output "DP-2" {
     mode "1920x1080@119.982"
@@ -99,6 +101,12 @@ window-rule {
     match app-id=r#"^steam$"# title=r#"^notificationtoasts_\d+_desktop$"#
     default-floating-position x=10 y=10 relative-to="bottom-right"
     open-focused false
+}
+// VRR only for games (outputs use on-demand=true)
+window-rule {
+    match app-id=r#"^steam_app_"#
+    match app-id=r#"^gamescope$"#
+    variable-refresh-rate true
 }
 window-rule {
     match app-id="^app.zen_browser.zen$"

@@ -5,6 +5,14 @@ binds {
     Mod+Shift+L { spawn-sh "noctalia msg panel-toggle session"; }
     Mod+Comma { spawn-sh "noctalia msg settings-toggle"; }
 
+    // Screenshots via Noctalia (override niri's built-in binds in config.kdl)
+    Print repeat=false { spawn "noctalia" "msg" "screenshot-region"; }
+    Ctrl+Print repeat=false { spawn "noctalia" "msg" "screenshot-fullscreen"; }
+    Alt+Print repeat=false { spawn "noctalia" "msg" "screenshot-window"; }
+    XF86Launch1 repeat=false { spawn "noctalia" "msg" "screenshot-region"; }
+    Ctrl+XF86Launch1 repeat=false { spawn "noctalia" "msg" "screenshot-fullscreen"; }
+    Alt+XF86Launch1 repeat=false { spawn "noctalia" "msg" "screenshot-window"; }
+
     XF86MonBrightnessUp allow-when-locked=true { spawn "noctalia" "msg" "brightness-up"; }
     XF86MonBrightnessDown allow-when-locked=true { spawn "noctalia" "msg" "brightness-down"; }
     XF86AudioRaiseVolume allow-when-locked=true { spawn "noctalia" "msg" "volume-up"; }

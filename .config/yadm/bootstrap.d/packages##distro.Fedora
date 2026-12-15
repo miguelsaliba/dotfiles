@@ -10,9 +10,9 @@ sudo dnf config-manager setopt max_parallel_downloads=10 defaultyes=True
 
 sudo dnf config-manager addrepo --from-repofile=https://pkgs.tailscale.com/stable/fedora/tailscale.repo
 
-# Terra, restricted to umbriel so it can't replace anything else (e.g. noctalia)
+# Terra, restricted to umbriel and luciole so it can't replace anything else (e.g. noctalia)
 sudo dnf install -y --nogpgcheck --repofrompath 'terra,https://repos.fyralabs.com/terra$releasever' terra-release
-sudo dnf config-manager setopt terra.includepkgs='terra-release*,umbriel*,xdg-desktop-portal-umbriel*'
+sudo dnf config-manager setopt terra.includepkgs='terra-release*,umbriel*,xdg-desktop-portal-umbriel*,luciole*'
 
 packages=(
     neovim
@@ -23,6 +23,7 @@ packages=(
     noctalia
     umbriel
     xdg-desktop-portal-umbriel
+    luciole
     adw-gtk3-theme
     breeze-cursor-theme
     ghostty

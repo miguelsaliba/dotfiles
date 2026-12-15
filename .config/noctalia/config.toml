@@ -78,6 +78,15 @@ enabled = [ "noctalia/translator" ]
 [shell]
 font_family = "Montserrat"
 telemetry_enabled = true
+polkit_agent = true
+
+    [shell.screenshot]
+    save_to_file = false
+    copy_to_clipboard = true
+    annotate = true
+
+    [shell.window_switcher]
+    mru = true
 
     [shell.panel]
     open_near_click_control_center = true
@@ -89,7 +98,7 @@ source = "wallpaper"
 wallpaper_scheme = "m3-content"
 
     [theme.templates]
-    builtin_ids = [ "gtk3", "gtk4", "qt" ]
+    builtin_ids = [ "gtk3", "gtk4", "qt", "umbriel", "luciole" ]
     community_ids = [ "pywalfox", "zapfast", "vicinae" ]
 
         [theme.templates.user.niri-colors]
