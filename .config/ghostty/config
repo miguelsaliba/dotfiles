@@ -10,9 +10,9 @@
 # reloaded while running; some only apply to new windows and others may require
 # a full restart to take effect.
 
-# noctalia dark is just a symlink due to a bug with ghostty not reporting the correct theme without separate theme names
+# dankcolors-dark is a symlink to dankcolors, needed until this is fixed:
 # https://github.com/ghostty-org/ghostty/pull/13605
-theme = light:noctalia,dark:noctalia-dark
+theme = light:dankcolors,dark:dankcolors-dark
 
 background-opacity = 0.8
 

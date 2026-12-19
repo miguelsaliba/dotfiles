@@ -14,3 +14,8 @@ post_hook = 'vicinae theme set matugen'
 # input_path = '/usr/share/quickshell/dms/matugen/templates/pywalfox-colors.json'
 # output_path = '~/.cache/wal/dank-pywalfox.json'
 # post_hook = 'sh -c "command -v pywalfox && test -f ~/.cache/wal/colors.json && pywalfox {{ mode }} && pywalfox update"'
+
+[templates.zapfast]
+input_path = '~/.config/matugen/templates/zapfast.json'
+output_path = '~/.config/zapfast/themes/dms.json'
+post_hook = 'sh -c "zapfast reload-themes >/dev/null 2>&1 || true"'

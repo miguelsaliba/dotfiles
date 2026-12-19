@@ -24,4 +24,10 @@ binds {
     XF86AudioRaiseVolume allow-when-locked=true { spawn "dms" "ipc" "call" "audio" "increment" "3"; }
     XF86MonBrightnessDown allow-when-locked=true { spawn "dms" "ipc" "call" "brightness" "decrement" "5" ""; }
     XF86MonBrightnessUp allow-when-locked=true { spawn "dms" "ipc" "call" "brightness" "increment" "5" ""; }
+    Print repeat=false hotkey-overlay-title="Screenshot: Region" { spawn "dms" "screenshot"; }
+    Ctrl+Print repeat=false hotkey-overlay-title="Screenshot: Screen" { spawn "dms" "screenshot" "full"; }
+    Alt+Print repeat=false hotkey-overlay-title="Screenshot: Window" { spawn "dms" "screenshot" "window"; }
+    XF86Launch1 repeat=false { spawn "dms" "screenshot"; }
+    Ctrl+XF86Launch1 repeat=false { spawn "dms" "screenshot" "full"; }
+    Alt+XF86Launch1 repeat=false { spawn "dms" "screenshot" "window"; }
 }
