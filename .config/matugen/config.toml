@@ -19,3 +19,7 @@ post_hook = 'vicinae theme set matugen'
 input_path = '~/.config/matugen/templates/zapfast.json'
 output_path = '~/.config/zapfast/themes/dms.json'
 post_hook = 'sh -c "zapfast reload-themes >/dev/null 2>&1 || true"'
+
+[templates.metrolist]
+input_path = '~/.config/matugen/templates/metrolist.properties'
+output_path = '~/.var/app/com.metrolist.desktop/config/metrolist/matugen.properties'

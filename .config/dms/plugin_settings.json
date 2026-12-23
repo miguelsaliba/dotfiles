@@ -11,5 +11,8 @@
     "noTrigger": true,
     "trigger": "",
     "calcEngine": "qalc"
+  },
+  "dankTranslate": {
+    "enabled": true
   }
 }

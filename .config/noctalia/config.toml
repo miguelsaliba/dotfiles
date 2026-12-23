@@ -69,6 +69,9 @@ enabled = true
 temperature_day = 6000
 temperature_night = 2500
 
+[audio]
+sound_volume = 0.3
+
 [notification]
 monitors = [ "DP-2" ]
 

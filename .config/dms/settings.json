@@ -782,5 +782,11 @@
   "spotlightSectionViewModes": {
     "apps": "list"
   },
-  "avatarRing": "none"
+  "avatarRing": "none",
+  "notificationDndWhileScreenSharing": false,
+  "dashOptions": {
+    "wellbeing": {
+      "panelRows": 5
+    }
+  }
 }
