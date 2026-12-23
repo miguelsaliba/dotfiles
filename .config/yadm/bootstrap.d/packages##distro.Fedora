@@ -1,7 +1,7 @@
 #!/bin/bash
 
 sudo dnf copr enable -y scottames/ghostty
-# sudo dnf copr enable -y duxlabs/dms
+sudo dnf copr enable -y duxlabs/dms
 sudo dnf copr enable -y quadratech188/vicinae
 sudo dnf copr enable -y dejan/lazygit
 sudo dnf copr enable -y jdxcode/mise
@@ -19,7 +19,8 @@ packages=(
     fd
     rg
     niri
-    # dms
+    dms
+    qalculate
     noctalia
     umbriel
     xdg-desktop-portal-umbriel
@@ -64,9 +65,9 @@ systemctl --user enable --now gcr-ssh-agent.socket
 
 sudo systemctl enable --now tailscaled
 
-# systemctl --user add-wants niri.service dms
+# Start dms with niri only (dms systemd enable runs: systemctl --user add-wants niri.service dms)
+dms systemd enable --compositor niri
 systemctl --user daemon-reload
-systemctl --user enable noctalia.service
 
 # Syncthing autostart
 mkdir ~/.config/autostart/ &> /dev/null
